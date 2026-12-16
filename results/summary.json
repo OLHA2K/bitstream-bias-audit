@@ -1,0 +1,100 @@
+{
+  "config": {
+    "bits_per_trial": 2048,
+    "trials_per_source": 200,
+    "seed": 20261216,
+    "familywise_alpha": 0.05,
+    "per_test_alpha": 0.025,
+    "biased_p_one": 0.56,
+    "markov_p_stay": 0.62
+  },
+  "groups": [
+    {
+      "source": "iid_fair",
+      "mean_one_rate": 0.50097412109375,
+      "mean_agreement_rate": 0.4978564453125,
+      "frequency_flag": {
+        "count": 5,
+        "rate": 0.025,
+        "wilson_95": [
+          0.010724719651761264,
+          0.05717834040664198
+        ]
+      },
+      "agreement_flag": {
+        "count": 5,
+        "rate": 0.025,
+        "wilson_95": [
+          0.010724719651761264,
+          0.05717834040664198
+        ]
+      },
+      "any_flag": {
+        "count": 9,
+        "rate": 0.045,
+        "wilson_95": [
+          0.023852543001492997,
+          0.0832967040018196
+        ]
+      }
+    },
+    {
+      "source": "iid_biased",
+      "mean_one_rate": 0.56160888671875,
+      "mean_agreement_rate": 0.5074365234375,
+      "frequency_flag": {
+        "count": 200,
+        "rate": 1.0,
+        "wilson_95": [
+          0.9811546736227335,
+          1.0
+        ]
+      },
+      "agreement_flag": {
+        "count": 10,
+        "rate": 0.05,
+        "wilson_95": [
+          0.02738264560076393,
+          0.08957814813877599
+        ]
+      },
+      "any_flag": {
+        "count": 200,
+        "rate": 1.0,
+        "wilson_95": [
+          0.9811546736227335,
+          1.0
+        ]
+      }
+    },
+    {
+      "source": "markov_sticky",
+      "mean_one_rate": 0.50081787109375,
+      "mean_agreement_rate": 0.6202490234375,
+      "frequency_flag": {
+        "count": 16,
+        "rate": 0.08,
+        "wilson_95": [
+          0.049840585889759974,
+          0.12598948826714396
+        ]
+      },
+      "agreement_flag": {
+        "count": 200,
+        "rate": 1.0,
+        "wilson_95": [
+          0.9811546736227335,
+          1.0
+        ]
+      },
+      "any_flag": {
+        "count": 200,
+        "rate": 1.0,
+        "wilson_95": [
+          0.9811546736227335,
+          1.0
+        ]
+      }
+    }
+  ]
+}
